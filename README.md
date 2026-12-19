@@ -4,6 +4,10 @@
 black holes, then watch their orbits and collisions evolve with Newtonian
 N-body physics.
 
+## Live demo
+
+[Open Multiverse on Vercel](https://multiverse-fc6v.vercel.app).
+
 ## Features
 
 - Create, fork, switch between, and compare up to six independent universes.
