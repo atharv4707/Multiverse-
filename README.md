@@ -16,8 +16,20 @@ N-body physics.
 
 ## Run
 
-Open `VOID 3D — Gravity Sandbox (1).html` in a modern browser. The page loads
-Three.js from a CDN, so an internet connection is required.
+Open `index.html` in a modern browser. The page loads Three.js from a CDN, so
+an internet connection is required.
+
+## Deploy with GitHub Pages
+
+The root `index.html` is the site entry point. To publish it:
+
+1. Push the repository to GitHub.
+2. In the repository, open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select the `main` branch and the `/(root)` folder, then save.
+
+GitHub Pages will provide the published URL in the Pages settings. The
+simulation uses Three.js from a CDN, so visitors need an internet connection.
 
 ## Controls
 
